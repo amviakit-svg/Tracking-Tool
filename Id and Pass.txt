@@ -1,0 +1,5 @@
+Run Backend : -venv\Scripts\activate; uvicorn main:app --port 8000
+
+Run Frontend :- npm run dev
+
+Admin Login : - Id - admin, Pass:- adminpassword
